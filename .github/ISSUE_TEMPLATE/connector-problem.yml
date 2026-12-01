@@ -1,0 +1,42 @@
+name: Connector problem
+description: Something does not work when you use SPclips from an AI assistant.
+title: "[Connector] "
+labels:
+  - connector
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting it. Never paste a password, a token or an authorization code here: this page is public.
+  - type: dropdown
+    id: client
+    attributes:
+      label: Client
+      options:
+        - Claude (web, desktop or mobile)
+        - Claude Code
+        - ChatGPT
+        - Cursor
+        - VS Code
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: tool
+    attributes:
+      label: Tool
+      description: The tool that failed, if you know it.
+      placeholder: process_clips
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you asked, what you expected, and what you got. Paste the error message if there is one.
+    validations:
+      required: true
+  - type: input
+    id: when
+    attributes:
+      label: When
+      description: Date and approximate time, with your time zone.
+      placeholder: 2026-12-01 around 17:00 CET

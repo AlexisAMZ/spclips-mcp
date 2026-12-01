@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Account, plan or billing
+    url: https://spclips.com?utm_source=github&utm_medium=issues&utm_campaign=spclips-mcp
+    about: Questions about your SPclips account go to contact@spclips.com, not here.
+  - name: Connector docs
+    url: https://spclips.com/connector?utm_source=github&utm_medium=issues&utm_campaign=spclips-mcp
+    about: Setup for each client, tools and limits.
