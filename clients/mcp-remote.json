@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "spclips": {
+      "command": "npx",
+      "args": ["-y", "mcp-remote", "https://spclips.com/api/mcp"]
+    }
+  }
+}

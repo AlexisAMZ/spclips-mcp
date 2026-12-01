@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "spclips": {
+      "type": "http",
+      "url": "https://spclips.com/api/mcp"
+    }
+  }
+}
